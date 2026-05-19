@@ -13,9 +13,9 @@
 
 Ich fokussiere mich auf die Entwicklung nativer Desktop-Anwendungen im Windows-Umfeld sowie auf performante, moderne Webpräsenzen. Mein Anspruch ist es, sauberen, wartbaren Code mit hoher Benutzerfreundlichkeit und einer soliden technischen Basis zu verbinden.
 
-*   **Desktop-Entwicklung:** Konzeption und Umsetzung nativer Windows-Anwendungen mittels C# und WPF.
-*   **Web-Entwicklung:** Erstellung moderner Webinterfaces mit Next.js, kombiniert mit robusten ASP.NET Core Backends.
-*   **Infrastruktur:** Setup und Verwaltung eigener Linux-Infrastrukturen, virtueller Server (Proxmox VE) und Container-Deployments.
+* **Desktop-Entwicklung:** Konzeption und Umsetzung nativer Windows-Anwendungen mittels C# und WPF.
+* **Web-Entwicklung:** Erstellung moderner Webinterfaces mit Next.js, kombiniert mit robusten ASP.NET Core Backends.
+* **Infrastruktur:** Setup und Verwaltung eigener Linux-Infrastrukturen, virtueller Server (Proxmox VE) und Container-Deployments.
 
 Ich bin immer auf der Suche nach neuen Projekten, um mich technisch weiterzuentwickeln, neue wertvolle Connections zu knüpfen und innovative Lösungen zu bauen.
 
@@ -51,9 +51,10 @@ Ich bin immer auf der Suche nach neuen Projekten, um mich technisch weiterzuentw
 
 ## 📊 GitHub Activities
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=paulberger353&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.vercel.app/?user=paulberger353&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=ff7b42&currStreakNum=c9d1d9&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=58a6ff&dates=8b949e" width="48%" alt="GitHub Streak" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=paulberger353&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <br><br>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=paulberger353&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -62,8 +63,8 @@ Ich bin immer auf der Suche nach neuen Projekten, um mich technisch weiterzuentw
 
 Lass uns vernetzen! Ich bin jederzeit offen für technische Diskussionen, neue Projektideen oder den Austausch innerhalb der Dev-Community.
 
-*   **E-Mail:** [paul@paulberg-software.de](mailto:paul@paulberg-software.de)
-*   **LinkedIn:** [linkedin.com/in/paul-berg-7363152b4](https://www.linkedin.com/in/paul-berg-7363152b4/)
+* **E-Mail:** [paul@paulberg-software.de](mailto:paul@paulberg-software.de)
+* **LinkedIn:** [linkedin.com/in/paul-berg-7363152b4](https://www.linkedin.com/in/paul-berg-7363152b4/)
 
 ---
 <p align="left"><sub>💻 Mit Leidenschaft für sauberen Code entwickelt | Zuletzt aktualisiert: 2026</sub></p>
