@@ -11,7 +11,9 @@
 
 ## 👨‍💻 Über mich
 
-Ich fokussiere mich auf die Entwicklung nativer Desktop-Anwendungen im Windows-Umfeld sowie auf performante, moderne Webpräsenzen. Mein Anspruch ist es, sauberen, wartbaren Code mit hoher Benutzerfreundlichkeit und einer soliden technischen Basis zu verbinden.
+Ich fokussiere mich auf die Entwicklung nativer Desktop-Anwendungen im Windows-Umfeld sowie auf performante, moderne Webpräsenzen. Mein Anspruch ist es, sauberen, wartbaren Code mit hoher Benutzerfreundlichkeit zu schreiben.
+
+**Meine Schwerpunkte:**
 
 * **Desktop-Entwicklung:** Konzeption und Umsetzung nativer Windows-Anwendungen mittels C# und WPF.
 * **Web-Entwicklung:** Erstellung moderner Webinterfaces mit Next.js, kombiniert mit robusten ASP.NET Core Backends.
@@ -31,6 +33,7 @@ Ich bin immer auf der Suche nach neuen Projekten, um mich technisch weiterzuentw
 
 ### 🌐 Web & UI-Frameworks
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
 ![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=windows&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
