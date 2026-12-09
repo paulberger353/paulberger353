@@ -1,73 +1,118 @@
-<h1 align="center">Paul Berg</h1>
-<p align="center"><strong>Software Engineer | .NET Desktop & Web Solutions</strong></p>
-<p align="center"><em>"Effiziente Windows-Anwendungen und moderne Web-Architekturen aus einer Hand."</em></p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/paul-berg-7363152b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:paul@paulberg-software.de"><img src="https://img.shields.io/badge/Email-Get_in_touch-DB4437?style=for-the-badge&logo=gmail" alt="Email" /></a>
-</p>
+# Paul Berg
 
----
+**Fachinformatiker Anwendungsentwicklung** · C#/.NET · MSSQL · Web
 
-## 👨‍💻 Über mich
+<a href="https://paul-berg.de"><img src="https://img.shields.io/badge/paul--berg.de-2F343B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjk3MzE2IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1IDE1IDAgMCAxIDAgMjBhMTUgMTUgMCAwIDEgMC0yMCIvPjwvc3ZnPg%3D%3D" alt="paul-berg.de" /></a>
+<a href="https://paulberg-software.de"><img src="https://img.shields.io/badge/Firma-2F343B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjk3MzE2IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iNCIgeT0iMiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjIwIiByeD0iMiIvPjxwYXRoIGQ9Ik05IDIydi00aDZ2NE04IDZoLjAxTTE2IDZoLjAxTTggMTBoLjAxTTE2IDEwaC4wMU04IDE0aC4wMU0xNiAxNGguMDEiLz48L3N2Zz4%3D" alt="Firma: paulberg-software.de" /></a>
+<a href="https://agentulo.de"><img src="https://img.shields.io/badge/Agentulo-2F343B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjk3MzE2IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDNsMS45IDUuMUwxOSAxMGwtNS4xIDEuOUwxMiAxN2wtMS45LTUuMUw1IDEwbDUuMS0xLjl6Ii8%2BPHBhdGggZD0iTTE5IDE3djRNMTcgMTloNCIvPjwvc3ZnPg%3D%3D" alt="agentulo.de" /></a>
+<a href="mailto:kontakt@paul-berg.de"><img src="https://img.shields.io/badge/Kontakt-2F343B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjk3MzE2IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiByeD0iMiIvPjxwYXRoIGQ9Im0yMiA2LTEwIDdMMiA2Ii8%2BPC9zdmc%2B" alt="Kontakt" /></a>
+<a href="https://news.paul-berg.de/"><img src="https://img.shields.io/badge/Newsletter-2F343B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjk3MzE2IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTQgNGgxM2EyIDIgMCAwIDEgMiAydjE0SDZhMiAyIDAgMCAxLTItMnpNMTkgOGgxYTEgMSAwIDAgMSAxIDF2OWEyIDIgMCAwIDEtMiAyTTggOGg3TTggMTJoN004IDE2aDQiLz48L3N2Zz4%3D" alt="Newsletter Gipfelnews" /></a>
 
-Ich fokussiere mich auf die Entwicklung nativer Desktop-Anwendungen im Windows-Umfeld sowie auf performante, moderne Webpräsenzen. Mein Anspruch ist es, sauberen, wartbaren Code mit hoher Benutzerfreundlichkeit zu schreiben.
+</div>
 
-**Meine Schwerpunkte:**
+<h2 align="center"><img src="https://img.shields.io/badge/-F97316?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTE2IDE4IDYtNi02LTZNOCA2bC02IDYgNiA2Ii8%2BPC9zdmc%2B" height="28" alt="" align="top" />&nbsp; Womit ich arbeite</h2>
 
-* **Desktop-Entwicklung:** Konzeption und Umsetzung nativer Windows-Anwendungen mittels C# und WPF.
-* **Web-Entwicklung:** Erstellung moderner Webinterfaces mit Next.js, kombiniert mit robusten ASP.NET Core Backends.
-* **Infrastruktur:** Setup und Verwaltung eigener Linux-Infrastrukturen, virtueller Server (Proxmox VE) und Container-Deployments.
+<table>
+<tr>
+<td width="30%" valign="top">
 
-Ich bin immer auf der Suche nach neuen Projekten, um mich technisch weiterzuentwickeln, neue wertvolle Connections zu knüpfen und innovative Lösungen zu bauen.
+<img src="https://img.shields.io/badge/Windows_%26_.NET-F97316?style=for-the-badge&logo=dotnet&logoColor=white" alt="Windows & .NET" /><br>
+Desktop-Programme und Web-APIs aus einem Guss
 
----
+</td>
+<td valign="top">
 
-## 🛠 Tech Stack
+<img src="https://img.shields.io/badge/C%23-Sprache-59616B?style=for-the-badge&labelColor=2F343B" alt="C#" />
+<img src="https://img.shields.io/badge/.NET-Plattform-59616B?style=for-the-badge&labelColor=2F343B&logo=dotnet&logoColor=F97316" alt=".NET" />
+<img src="https://img.shields.io/badge/WPF-Desktop-59616B?style=for-the-badge&labelColor=2F343B&logo=dotnet&logoColor=F97316" alt="WPF" />
+<img src="https://img.shields.io/badge/ASP.NET_Core-Web--API-59616B?style=for-the-badge&labelColor=2F343B&logo=dotnet&logoColor=F97316" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/SQL_Server-Datenbank-59616B?style=for-the-badge&labelColor=2F343B" alt="SQL Server" />
 
-### 💻 Programmiersprachen & Core
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="30%" valign="top">
 
-### 🌐 Web & UI-Frameworks
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=windows&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://img.shields.io/badge/Web-F97316?style=for-the-badge&logo=html5&logoColor=white" alt="Web" /><br>
+Alles, was im Browser läuft oder ihn beliefert
 
-### 🗄 Datenbanken
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+</td>
+<td valign="top">
 
-### ⚙️ Infrastruktur & Tools
-![Proxmox](https://img.shields.io/badge/Proxmox-E56600?style=for-the-badge&logo=proxmox&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<img src="https://img.shields.io/badge/HTML-Markup-59616B?style=for-the-badge&labelColor=2F343B&logo=html5&logoColor=F97316" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-Styling-59616B?style=for-the-badge&labelColor=2F343B&logo=css&logoColor=F97316" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-Sprache-59616B?style=for-the-badge&labelColor=2F343B&logo=javascript&logoColor=F97316" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-Sprache-59616B?style=for-the-badge&labelColor=2F343B&logo=typescript&logoColor=F97316" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Astro-Framework-59616B?style=for-the-badge&labelColor=2F343B&logo=astro&logoColor=F97316" alt="Astro" />
+<img src="https://img.shields.io/badge/Next.js-Framework-59616B?style=for-the-badge&labelColor=2F343B&logo=nextdotjs&logoColor=F97316" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-Styling-59616B?style=for-the-badge&labelColor=2F343B&logo=tailwindcss&logoColor=F97316" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Node.js-Laufzeit-59616B?style=for-the-badge&labelColor=2F343B&logo=nodedotjs&logoColor=F97316" alt="Node.js" />
+<img src="https://img.shields.io/badge/REST_%2F_JSON-Schnittstelle-59616B?style=for-the-badge&labelColor=2F343B&logo=json&logoColor=F97316" alt="REST / JSON" />
 
----
+</td>
+</tr>
+<tr>
+<td width="30%" valign="top">
 
-## 📊 GitHub Activities
+<img src="https://img.shields.io/badge/Server_%26_Betrieb-F97316?style=for-the-badge&logo=debian&logoColor=white" alt="Server & Betrieb" /><br>
+Wo und wie die Software läuft und verwaltet wird
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=paulberger353&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <br><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=paulberger353&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+</td>
+<td valign="top">
 
----
+<img src="https://img.shields.io/badge/Linux_%2F_Debian-Server-59616B?style=for-the-badge&labelColor=2F343B&logo=debian&logoColor=F97316" alt="Linux / Debian" />
+<img src="https://img.shields.io/badge/Proxmox-Hypervisor-59616B?style=for-the-badge&labelColor=2F343B&logo=proxmox&logoColor=F97316" alt="Proxmox" />
+<img src="https://img.shields.io/badge/Docker-Container-59616B?style=for-the-badge&labelColor=2F343B&logo=docker&logoColor=F97316" alt="Docker" />
+<img src="https://img.shields.io/badge/Cloudflare-Hosting-59616B?style=for-the-badge&labelColor=2F343B&logo=cloudflare&logoColor=F97316" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Git-Versionierung-59616B?style=for-the-badge&labelColor=2F343B&logo=git&logoColor=F97316" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-Code--Hosting-59616B?style=for-the-badge&labelColor=2F343B&logo=github&logoColor=F97316" alt="GitHub" />
+<img src="https://img.shields.io/badge/MySQL-Datenbank-59616B?style=for-the-badge&labelColor=2F343B&logo=mysql&logoColor=F97316" alt="MySQL" />
 
-## 📬 Kontakt & Vernetzung
+</td>
+</tr>
+<tr>
+<td width="30%" valign="top">
 
-Lass uns vernetzen! Ich bin jederzeit offen für technische Diskussionen, neue Projektideen oder den Austausch innerhalb der Dev-Community.
+<img src="https://img.shields.io/badge/Labor:_Hardware_%26_KI-F97316?style=for-the-badge&logo=espressif&logoColor=white" alt="Labor: Hardware & KI" /><br>
+Basteln und Ausprobieren
 
-* **E-Mail:** [paul@paulberg-software.de](mailto:paul@paulberg-software.de)
-* **LinkedIn:** [linkedin.com/in/paul-berg-7363152b4](https://www.linkedin.com/in/paul-berg-7363152b4/)
+</td>
+<td valign="top">
 
----
-<p align="left"><sub>💻 Mit Leidenschaft für sauberen Code entwickelt | Zuletzt aktualisiert: 2026</sub></p>
+<img src="https://img.shields.io/badge/Mikrocontroller-Hardware-59616B?style=for-the-badge&labelColor=2F343B&logo=espressif&logoColor=F97316" alt="Mikrocontroller" />
+<img src="https://img.shields.io/badge/Python-Skripte-59616B?style=for-the-badge&labelColor=2F343B&logo=python&logoColor=F97316" alt="Python" />
+<img src="https://img.shields.io/badge/Gemini-KI--Modell-59616B?style=for-the-badge&labelColor=2F343B&logo=googlegemini&logoColor=F97316" alt="Gemini" />
+<img src="https://img.shields.io/badge/Claude_Code-KI--Assistent-59616B?style=for-the-badge&labelColor=2F343B&logo=claude&logoColor=F97316" alt="Claude Code" />
+
+</td>
+</tr>
+</table>
+
+<h2 align="center"><img src="https://img.shields.io/badge/-F97316?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgN2EyIDIgMCAwIDEgMi0yaDRsMiAyaDhhMiAyIDAgMCAxIDIgMnY4YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yeiIvPjwvc3ZnPg%3D%3D" height="28" alt="" align="top" />&nbsp; Projekte</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/paulberger353/ticketsystem-showcase"><img src="https://img.shields.io/badge/ticketsystem--showcase-F97316?style=for-the-badge&logo=github&logoColor=white" alt="ticketsystem-showcase" /></a><br>
+Demo-Kundenportal für Softwareprojekte, komplett serverlos<br><br>
+<img src="https://img.shields.io/badge/Cloudflare-Pages_%C2%B7_Workers_%C2%B7_D1-59616B?style=for-the-badge&labelColor=2F343B&logo=cloudflare&logoColor=F97316" alt="Cloudflare Pages, Workers, D1" />
+<img src="https://img.shields.io/badge/JavaScript-2F343B?style=for-the-badge&logo=javascript&logoColor=F97316" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML-2F343B?style=for-the-badge&logo=html5&logoColor=F97316" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-2F343B?style=for-the-badge&logo=css&logoColor=F97316" alt="CSS" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/paulberger353/ESP32-Alarmanlage"><img src="https://img.shields.io/badge/ESP32--Alarmanlage-F97316?style=for-the-badge&logo=github&logoColor=white" alt="ESP32-Alarmanlage" /></a><br>
+Alarmanlage auf ESP32-Basis<br><br>
+<img src="https://img.shields.io/badge/ESP32-Hardware-59616B?style=for-the-badge&labelColor=2F343B&logo=espressif&logoColor=F97316" alt="ESP32" />
+<img src="https://img.shields.io/badge/C%2B%2B-2F343B?style=for-the-badge&logo=cplusplus&logoColor=F97316" alt="C++" />
+<img src="https://img.shields.io/badge/C%23-2F343B?style=for-the-badge" alt="C#" />
+<img src="https://img.shields.io/badge/JavaScript-2F343B?style=for-the-badge&logo=javascript&logoColor=F97316" alt="JavaScript" />
+
+</td>
+</tr>
+</table>
